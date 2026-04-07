@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Açaí Personalizado</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Açaí Personalizado</h1>
+
+<div class="container">
+
+    <!-- LADO ESQUERDO (IMAGEM) -->
+    <div class="produto">
+        <img id="imagemProduto" src="https://i.pinimg.com/736x/66/18/d3/6618d31256492e43bae459a62b6354f0.jpg" alt="Açaí">
+        
+        <select onchange="trocarImagem(this.value)">
+    <button>pedir</button>
+            <option value="https://d2nagnwby8accc.cloudfront.net/companies/products/images/800/ba95578f-d7b1-4365-aba5-f4aa86e1f799.webp">Açaí Tradicional</option>
+            <option value="https://d2nagnwby8accc.cloudfront.net/companies/products/images/800/5cb7c2b2-ddd0-4865-9186-08b3d982998c.webp">Casadinho Açaí com Cupuaçu </option>
+            <option value="https://d2nagnwby8accc.cloudfront.net/companies/products/images/800/5cb7c2b2-ddd0-4865-9186-08b3d982998c.webp">Cupuaçu</option>
+            <option value="https://d2nagnwby8accc.cloudfront.net/companies/products/images/800/cc268108-a5cb-4cd8-8458-0e2f9431d0d8.webp">Sorvetes</option>
+            <option value="ttps://d2nagnwby8accc.cloudfront.net/companies/products/images/800/252d093f-02e4-4e72-85e7-d4dc0cad7965.webp">Açaí com Sorvete</option>
+            <option value="https://d2nagnwby8accc.cloudfront.net/companies/products/images/800/98d6124f-d514-4c1d-b5cb-bc4ad0f7a27d.webp"></option>">Batidinha de Açaí</option>
+        </select>
+    </div>
+
+    <!-- LADO DIREITO (ADICIONAIS) -->
+    <div class="adicionais">
+
+        <h2>Tamanho</h2>
+    <select id="tamanho">
+      <option value="10">300ml - R$12,00</option>
+      <option value="15">400ml - R$15,00</option>
+      <option value="20">500ml - R$18,00</option>
+      <option value="20">1 litro - R$20,00</option>
+    </select>
+
+
+    <h2>Adicionais</h2>
+    <label><input type="checkbox" value="2"> Banana (+R$2,00)</label>
+    <label><input type="checkbox" value="3"> Confete (+R$3,00)</label>
+    <label><input type="checkbox" value="2"> Leite em pó (+R$2,00)</label>
+    <label><input type="checkbox" value="2"> Bolinha de cereal (+R$2,00)</label>
+    <label><input type="checkbox" value="2"> Granola (+R$2,00)</label>
+    <label><input type="checkbox" value="2"> Paçoca (+R$2,00)</label>
+    <label><input type="checkbox" value="3"> Gotas de Chocolate (+R$3,00)</label>
+    <label><input type="checkbox" value="2"> Chocolate granulado (+R$2,00)</label>
+    <label><input type="checkbox" value="2"> Palito biju (+R$2,00)</label>
+    <label><input type="checkbox" value="3"> Marshmallow (+R$3,00)</label>
+
+        <h2>Coberturas</h2>
+
+        <label><input type="checkbox" value="Chocolate"> Chocolate</label>
+        <label><input type="checkbox" value="Morango"> Morango</label>
+        <label><input type="checkbox" value="Caramelo"> Caramelo</label>
+        <label><input type="checkbox" value="leite condensado"> leite condensado</label>
+        <label><input type="checkbox" value="kiwi"> kiwi</label>
+        <label><input type="checkbox" value="maracujá"> maracujá</label>
+        <label><input type="checkbox" value="abacaxi"> abacaxi</label>
+
+
+
+        <h2>Extras</h2>
+
+        <label><input type="checkbox" value="4"> nutela 25g (+R$5,00)</label>
+        <label><input type="checkbox" value="5"> creme de ninho 25g (+R$4,00)</label>
+        <label><input type="checkbox" value="4"> bombo ouro branco (+R$3,00)</label>
+        <label><input type="checkbox" value="5"> Morango (+R$2,50)</label>
+        <label><input type="checkbox" value="5"> ovomaltine(+R$4,00)</label>
+
+
+        <h3>Total: R$ <span id="total">0</span></h3>
+
+        <button onclick="finalizarPedido()">Finalizar Pedido</button>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

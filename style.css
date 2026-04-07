@@ -1,0 +1,130 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #1a141b;
+    text-align: center;
+}
+
+header {
+    background-color: #6a1b9a;
+    color: white;
+    padding: 15px;
+}
+
+.banner {
+    background: url('https://via.placeholder.com/800x300') no-repeat center;
+    background-size: cover;
+    color: white;
+    padding: 80px 20px;
+}
+
+.info {
+    margin: 20px;
+}
+
+button {
+    background-color: #8e24aa;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+    border-radius: 8px;
+}
+
+button:hover {
+    background-color: #6a1b9a;
+}
+
+.hidden {
+    display: none;
+    margin-top: 10px;
+}
+
+.cardapio {
+    padding: 20px;
+}
+
+.produtos {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 15px;
+}
+
+.item {
+    background: rgb(210, 62, 233);
+    padding: 10px;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(201, 3, 241, 0.1);
+}
+
+.item img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.pedido {
+    margin: 30px;
+}
+body {
+    font-family: Arial;
+    text-align: center;
+    background: #6a1b9a;
+    color: white;
+}
+
+form {
+    background: white;
+    color: black;
+    padding: 20px;
+    margin: 20px auto;
+    width: 300px;
+    border-radius: 10px;
+}
+
+h1 {
+    color: #ffeb3b;
+}
+
+label {
+    display: block;
+    margin: 5px;
+}
+
+button {
+    background: green;
+    color: white;
+    padding: 10px;
+    border: none;
+    margin-top: 10px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: darkgreen;
+}
+.container {
+    display: flex;              /* coloca os elementos lado a lado */
+    justify-content: space-between; /* espaço entre eles */
+    align-items: flex-start;    /* alinha pelo topo */
+    gap: 30px;                  /* espaço entre os blocos */
+    margin-top: 20px;
+}
+
+.produto, .adicionais {
+    flex: 1;                    /* cada bloco ocupa metade da largura */
+}
+
+.produto {
+    text-align: center;         /* centraliza imagem e select */
+}
+
+.produto img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+}
